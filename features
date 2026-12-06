@@ -1,0 +1,23 @@
+# Calc Pro — Scientific & CAS Studio (125+ Built-In Apps)
+
+A fast, modern desktop scientific & Computer Algebra System (CAS) calculator built with Python, PyQt6, SymPy, NumPy, and Matplotlib—inspired by the **HP Prime**, **TI-Nspire CX II CAS**, and **Casio fx-CG500**.
+
+## ⬇️ Download for macOS (Apple Silicon)
+**[Download Calc-Pro-macOS.zip (Latest Release)](https://github.com)**
+
+> **First Launch on macOS:**
+> 1. Double-click `Calc-Pro-macOS.zip` to unzip **Calc Pro.app**.
+> 2. Drag **Calc Pro** into your **Applications** folder.
+> 3. **Right-Click (or Control-Click) → Open** on first launch.
+
+## ✨ Highlights (125 Apps Included)
+- **CAS & Symbolic Algebra:** Symbolic integration, differentiation, limits, Taylor series, matrix decompositions, Group Theory, K-Theory, Knot Theory, Elliptic Curve Crypto, Model Theory, and Type Theory.
+- **Interactive Graphing & Picture Plot:** Load or paste any image, click to trace `(x, y)` coordinates, and auto-fit Linear, Quadratic, Cubic, or Logarithmic Spiral curves—plus built-in physics demo scenes.
+- **3D & Physics Labs:** 3D Torus Knots, Quantum Computing Bloch Sphere, General Relativity, QFT, Control Theory, and Orbital Mechanics.
+- **Custom App IDE:** Build and save your own PyQt6 calculator apps directly inside Calc Pro.
+
+## 🛠 Run from Source
+```bash
+pip install PyQt6 sympy numpy matplotlib
+python calculator.py
+```
